@@ -1,0 +1,35 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <form action="signup.php" method="post">
+      <h2>Sign up</h2>
+        <div class="input-field">
+        <input type="text" id="username" name="username" required>
+        <label>Enter your username</label>
+      </div>
+      <div class="input-field">
+        <input type="password" id="password" name="password"required>
+        <label>Enter your password</label>
+      </div> <br>
+      <!-- <div class="forget">
+        <label for="remember">
+          <input type="checkbox" id="remember">
+          <p>Remember me</p>
+        </label>
+        <a href="#">Forgot password?</a>
+      </div> -->
+      <button type="submit">Log In</button>
+      <div class="register">
+        <p>Already have an account?<a href="login.html">Login</a></p>
+      </div>
+    </form>
+  </div>
+</body>
+</html> 
